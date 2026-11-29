@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my homepage! I am an Assistant Professor in the Département de mathématiques at the Université du Québec à Montréal (UQAM), where my appointment begins in December 2026. Before joining UQAM, I was a Scott-Titterington Research Fellow in the School of Mathematics and Statistics at the University of Glasgow. I completed my PhD in Biostatistics at McGill University in 2024, working with Erica E. M. Moodie and Nema Dean. Earlier, I earned an MSc in Statistics and a BSc in Mathematics from the Université de Montréal.
+Since December 2026, I am an Assistant Professor in the Département de mathématiques at the Université du Québec à Montréal (UQAM). Before joining UQAM, I was a Scott-Titterington Research Fellow in the School of Mathematics and Statistics at the University of Glasgow. I completed my PhD in Biostatistics at McGill University in 2024, working with Erica E. M. Moodie and Nema Dean. Earlier, I earned an MSc in Statistics and a BSc in Mathematics from the Department of Mathematics and Statistics at Université de Montréal.
 
 ## Research
 
@@ -17,4 +17,4 @@ You can find my [journal articles and preprints](/publications/), [talks](/talks
 
 ## Contact
 
-I welcome questions about my research and possible collaborations. You can reach me at [vanessa.mcnealis@glasgow.ac.uk](mailto:vanessa.mcnealis@glasgow.ac.uk), and find my academic profiles linked in the sidebar.
+I welcome questions about my research and possible collaborations, and I encourage prospective students to contact me via email, explaining how our research interests align, and attaching their CV and transcripts. You can reach me at [vanessa.mcnealis@glasgow.ac.uk](mailto:vanessa.mcnealis@glasgow.ac.uk).
