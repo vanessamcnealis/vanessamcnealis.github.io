@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2009-10-01-paper-title-number-1
 excerpt: 'This paper accounts for unmeasured clustered confounding in network-based observational studies.'
-date: 2026-02
+date: 2026-02-01
 venue: 'Statistical Methods in Medical Research'
 slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 paperurl: 'https://journals.sagepub.com/doi/epub/10.1177/09622802251403355'
