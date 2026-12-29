@@ -258,3 +258,12 @@
     }
   }
 }
+
+@media (min-width: 1024px) {
+  .author__urls li.author__desktop {
+    display: flex;
+    align-items: baseline;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
