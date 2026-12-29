@@ -28,7 +28,7 @@ You can [email me](mailto:{{ site.author.email }}?subject=Full%20CV) for a copy 
 
 - Ph.D. in Biostatistics, McGill University, 2020–2024<br>
   <small>Thesis · [Improved Inference for Causal Effects in Network-Based Observational Studies](https://doi.org/10.82308/32858)</small><br>
-  <small>Supervisors: Dr [Erica E. M. Moodie](https://www.ericamoodie.com) and [Dr Nema Dean](https://www.gla.ac.uk/schools/mathematicsstatistics/staff/nemadean/)
+  <small>Supervisors: [Dr Erica E. M. Moodie](https://www.ericamoodie.com) and [Dr Nema Dean](https://www.gla.ac.uk/schools/mathematicsstatistics/staff/nemadean/)
 
 - M.Sc. in Statistics, Université de Montréal, 2017–2019<br>
   <small>Mémoire · <a lang="fr" href="https://doi.org/10.71781/15324">Estimateur bootstrap de la variance d’un estimateur de quantile en contexte de population finie</a></small> <br>
