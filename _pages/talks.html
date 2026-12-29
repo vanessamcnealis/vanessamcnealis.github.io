@@ -7,19 +7,23 @@ author_profile: true
 {% comment %}
   The initial list works without JavaScript. The script below updates it between
   GitHub Pages builds. Month-only dates stay upcoming until the month ends.
+  Entries with outreach: true always appear in the dedicated outreach section.
 {% endcomment %}
 {% assign today = site.time | date: "%Y-%m-%d" %}
 {% assign ordered = site.talks | sort: 'date' %}
 {% assign upcoming = "" %}
 {% assign past = "" %}
 {% assign posters = "" %}
+{% assign outreach = "" %}
 {% for post in ordered %}
   {% assign last_day = post.end_date | default: post.date | date: "%Y-%m-%d" %}
   {% if post.date_precision == "month" and post.end_date == nil %}
     {% assign last_day = post.date | date: "%Y-%m-31" %}
   {% endif %}
   {% capture row %}{% include archive-single-talk-cv.html %}{% endcapture %}
-  {% if last_day >= today %}
+  {% if post.outreach %}
+    {% assign outreach = outreach | prepend: row %}
+  {% elsif last_day >= today %}
     {% assign upcoming = upcoming | append: row %}
   {% elsif post.poster %}
     {% assign posters = posters | prepend: row %}
@@ -29,6 +33,7 @@ author_profile: true
 {% endfor %}
 
 <style>
+  #presentations section { scroll-margin-top: 85px; }
   #presentations section[hidden] { display: none; }
   #presentations h2 { margin: 1.45em 0 0; font-size: 1.28em; }
   #presentations ul { list-style: none; margin: .55em 0 0; padding: 0; }
@@ -57,6 +62,10 @@ author_profile: true
     <h2 id="posters-label">Posters</h2>
     <ul>{{ posters }}</ul>
   </section>
+  <section id="outreach" aria-labelledby="outreach-label"{% if outreach == "" %} hidden{% endif %}>
+    <h2 id="outreach-label">Outreach activities and workshops</h2>
+    <ul>{{ outreach }}</ul>
+  </section>
 </div>
 <script>
 (function () {
@@ -69,6 +78,7 @@ author_profile: true
   var today = [date.year, date.month, date.day].join('-');
   var groups = { upcoming: [], past: [], posters: [] };
   root.querySelectorAll('.talk-entry').forEach(function (item) {
+    if (item.closest('#outreach')) return;
     var key = item.dataset.ends >= today ? 'upcoming' : item.dataset.poster === 'yes' ? 'posters' : 'past';
     groups[key].push(item);
   });
