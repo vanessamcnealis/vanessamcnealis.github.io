@@ -1,41 +1,19 @@
-{% include base_path %}
-
-{% if post.header.teaser %}
-  {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-{% else %}
-  {% assign teaser = site.teaser %}
+{% comment %}One row, shared by /talks/ and the talks list on /cv/.{% endcomment %}
+{% assign talk_date = post.date | date: "%B %-d, %Y" %}
+{% if post.meeting_dates %}
+  {% assign talk_date = post.meeting_dates %}
+{% elsif post.date_precision == "month" %}
+  {% assign talk_date = post.date | date: "%B %Y" %}
 {% endif %}
-
-{% if post.id %}
-  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% else %}
-  {% assign title = post.title %}
+{% assign ends = post.end_date | default: post.date | date: "%Y-%m-%d" %}
+{% if post.date_precision == "month" and post.end_date == nil %}
+  {% assign ends = post.date | date: "%Y-%m-31" %}
 {% endif %}
-
-<div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <li>
-    {% if include.type == "grid" and teaser %}
-      <div class="archive__item-teaser">
-        <img src=
-          {% if teaser contains "://" %}
-            "{{ teaser }}"
-          {% else %}
-            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
-          {% endif %}
-          alt="">
-      </div>
-    {% endif %}
-    <h3 class="archive__item-title" itemprop="headline">
-      {% if post.link %}
-        <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
-      {% else %}
-        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
-      {% endif %}
-    </h3>
-    {% if post.date %}<p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{post.type}} at {{ post.venue }},  {{post.location}}</p>{% endif %}
-    </li>
-  </article>
-</div>
-
+<li class="talk-entry" data-ends="{{ ends }}" data-start="{{ post.date | date: '%Y-%m-%d' }}" data-poster="{% if post.poster %}yes{% else %}no{% endif %}">
+  <div class="talk-date">{{ talk_date | escape }}{% if post.meeting_dates %} <span class="meeting-label">(meeting dates)</span>{% endif %}</div>
+  <div class="talk-info">
+    <strong><a href="{{ post.url | relative_url }}"{% if post.title_lang %} lang="{{ post.title_lang | escape }}"{% endif %}>{{ post.title | escape }}</a></strong>
+    <div class="talk-venue">{{ post.type | escape }} · {{ post.venue | escape }} · {{ post.location | escape }}</div>
+    {% if post.credit %}<div class="talk-credit">{{ post.credit | escape }}</div>{% endif %}
+  </div>
+</li>

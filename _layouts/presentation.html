@@ -1,0 +1,25 @@
+---
+layout: archive
+---
+{% assign date_text = page.date | date: "%B %-d, %Y" %}
+{% if page.meeting_dates %}
+  {% assign date_text = page.meeting_dates | append: " (meeting dates)" %}
+{% elsif page.date_precision == "month" %}
+  {% assign date_text = page.date | date: "%B %Y" %}
+{% endif %}
+<div class="presentation-detail">
+  <p><strong>{{ page.type | escape }}</strong> · {{ date_text | escape }}<br>
+     {{ page.venue | escape }} · {{ page.location | escape }}</p>
+  {% if page.credit %}<p>{{ page.credit | escape }}</p>{% endif %}
+  {% if page.session %}<p><strong>Session</strong><br>{{ page.session | escape }}</p>{% endif %}
+  {{ content }}
+  {% if page.award %}<p><em>{{ page.award | escape }}</em></p>{% endif %}
+  {% if page.program_url or page.paper_url or page.slidesurl %}
+    <ul>
+      {% if page.program_url %}<li><a href="{{ page.program_url | escape }}">{{ page.program_label | default: 'Program' | escape }}</a></li>{% endif %}
+      {% if page.paper_url %}<li><a href="{{ page.paper_url | escape }}">Related paper</a></li>{% endif %}
+      {% if page.slidesurl %}<li><a href="{{ page.slidesurl | relative_url }}">Slides</a></li>{% endif %}
+    </ul>
+  {% endif %}
+  <p><a href="{{ '/talks/' | relative_url }}">← All talks and presentations</a></p>
+</div>
