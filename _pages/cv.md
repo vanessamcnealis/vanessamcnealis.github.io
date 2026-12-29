@@ -57,7 +57,7 @@ You can [email me](mailto:{{ site.author.email }}?subject=Full%20CV) for a copy 
   <small>Université de Montréal, 2019</small>
 - Best Poster, Survey Research Methods Section<br>
   <small>American Statistical Association, shared award, 2019</small>
-- Graduate scholarship
+- Graduate scholarship<br>
   <small>Institut des sciences mathématiques, 2018</small>
 
 ## Supervision
@@ -82,7 +82,7 @@ You can [email me](mailto:{{ site.author.email }}?subject=Full%20CV) for a copy 
 ### At other universities
 
 - Advanced Data Analysis (STATS 4039/5051)<br>
-  <small>University of Glasgow, Fall 2026</small>
+  <small>University of Glasgow, Fall 2026</small><br>
   <small>Alongside [Dr Craig Alexander](https://www.gla.ac.uk/schools/mathematicsstatistics/staff/craigalexander/)</small>
 - Design of Experiments (STATS 3013/4008/5017)<br>
   <small>University of Glasgow, Winter 2025 and Winter 2026</small>
