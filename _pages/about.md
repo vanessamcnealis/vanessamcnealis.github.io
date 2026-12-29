@@ -9,7 +9,7 @@ redirect_from:
 
 Since December 2026, I am an Assistant Professor in the Département de mathématiques at the Université du Québec à Montréal (UQAM). Before joining UQAM, I was a Scott-Titterington Research Fellow in the School of Mathematics and Statistics at the University of Glasgow. I completed my PhD in Biostatistics at McGill University in 2024, working with Erica E. M. Moodie and Nema Dean. Earlier, I earned an MSc in Statistics and a BSc in Mathematics from the Department of Mathematics and Statistics at Université de Montréal.
 
-Outside of work, I love the great outdoors, and in particular hiking and skiing. I am interested in wellness in general and interested in contributing to health research through statistics.
+Outside of work, I enjoy the great outdoors, and in particular hiking and skiing. I am interested in wellness in general and interested in contributing to health research through statistics.
 
 ## Research
 
