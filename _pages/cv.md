@@ -57,6 +57,8 @@ You can [email me](mailto:{{ site.author.email }}?subject=Full%20CV) for a copy 
   <small>Université de Montréal, 2019</small>
 - Best Poster, Survey Research Methods Section<br>
   <small>American Statistical Association, shared award, 2019</small>
+- Graduate scholarship
+  <small>Institut des sciences mathématiques, 2018</small>
 
 ## Supervision
 
