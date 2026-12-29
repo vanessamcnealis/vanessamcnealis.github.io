@@ -62,7 +62,7 @@ You can [email me](mailto:{{ site.author.email }}?subject=Full%20CV) for a copy 
 
 ### Undergraduate dissertations at the University of Glasgow
 
-- Beth Maclean, 2025–2026<br>
+- [Beth Maclean](https://www.gla.ac.uk/schools/mathematicsstatistics/staff/index.html/staffcontact/person/4ed9eae48391?beta=true), 2025–2026<br>
   <small>Modelling epidemic spread in contact networks</small>
 - Shihong Wang, 2025–2026<br>
   <small>An empirical investigation of methods for missing edge data in social networks</small>
@@ -81,6 +81,7 @@ You can [email me](mailto:{{ site.author.email }}?subject=Full%20CV) for a copy 
 
 - Advanced Data Analysis (STATS 4039/5051)<br>
   <small>University of Glasgow, Fall 2026</small>
+  <small>Alongside [Dr Craig Alexander](https://www.gla.ac.uk/schools/mathematicsstatistics/staff/craigalexander/)</small>
 - Design of Experiments (STATS 3013/4008/5017)<br>
   <small>University of Glasgow, Winter 2025 and Winter 2026</small>
 - Introduction to Statistical Software (EPIB 613)<br>
@@ -98,8 +99,8 @@ You can [email me](mailto:{{ site.author.email }}?subject=Full%20CV) for a copy 
 ## Service
 
 - I serve on the Statistical Society of Canada’s Student Travel Grants Committee (2024–2027) and previously served on its Students and Recent Graduates Committee (2023–2025).
-- I organised the [Statistics Seminar Series](https://www.gla.ac.uk/schools/mathematicsstatistics/events/archive/?seriesID=1) at the University of Glasgow from 2024 to 2026.
-- I co-chaired McGill (Bio)stat Research Day in 2024 and the 11th Canadian Statistics Student Conference in 2023.
+- I organised the [Statistics Seminar Series](https://www.gla.ac.uk/schools/mathematicsstatistics/events/archive/?seriesID=1) at the University of Glasgow from 2024 to 2026 alongside [Dr Lawrence Bull](https://labull.github.io).
+- I co-chaired McGill (Bio)stat Research Day in 2024 alongside [Dr Marc Parsons](https://www.ctnplus.ca/our-people/marc-parsons/) and the 11th Canadian Statistics Student Conference in 2023 alongside [Dr Luke Hagar](https://lmhagar.github.io).
 - I have reviewed manuscripts for the *Journal of the Royal Statistical Society, Series A*, *Statistics in Medicine*, *The International Journal of Biostatistics*, *Computational Statistics & Data Analysis*, *Communications in Statistics – Theory and Methods*, *BMJ Open*, *BMJ Public Health* and *Digital Health*.
 
 </div>
