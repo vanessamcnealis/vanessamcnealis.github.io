@@ -13,7 +13,7 @@ Outside of work, I enjoy the great outdoors, and in particular hiking and skiing
 
 ## Research
 
-I develop statistical methods for causal inference with complex relational data such as social network data. I am especially interested in how interventions affect both the people who receive them and others in their networks, in how homophily and unmeasured confounding complicate these questions, and in building safeguards against those threats through robust inference. I also work on survey sampling and longitudinal respondent-driven sampling data, with applications in population health and education.
+My research develops statistical methods for causal inference with complex relational data such as social network data. I am especially interested in how interventions affect both the people who receive them and others in their networks, in how homophily and unmeasured confounding complicate these questions, and in building safeguards against those threats through robust inference. I also work on survey sampling and longitudinal respondent-driven sampling data, with applications in population health and education.
 
 You can find my [journal articles and preprints](/publications/), [talks](/talks/), and [CV](/cv/).
 
