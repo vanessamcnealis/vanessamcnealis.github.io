@@ -1,0 +1,56 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+{% endif %}
+
+{% include base_path %}
+
+<!-- New style rendering if publication categories are defined -->
+{% if site.publication_category %}
+  {% for category in site.publication_category  %}
+    {% assign title_shown = false %}
+    {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% unless title_shown %}
+        <h2>{{ category[1].title }}</h2><hr />
+        {% assign title_shown = true %}
+      {% endunless %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
+
+<section id="theses" aria-labelledby="theses-title" style="scroll-margin-top: 5rem;">
+  <h2 id="theses-title">Theses</h2>
+  <hr />
+
+  <div class="list__item">
+    <article class="archive__item">
+      <h3 class="archive__item-title">
+        <a href="https://doi.org/10.82308/32858">Improved Inference for Causal Effects in Network-Based Observational Studies</a>
+      </h3>
+      <p>Ph.D. thesis in Biostatistics, <i>McGill University</i>, <time datetime="2025">2025</time> (defended in 2024).</p>
+    </article>
+  </div>
+
+  <div class="list__item">
+    <article class="archive__item">
+      <h3 class="archive__item-title">
+        <a lang="fr" href="https://doi.org/10.71781/15324">Estimateur bootstrap de la variance d’un estimateur de quantile en contexte de population finie</a>
+      </h3>
+      <p>M.Sc. thesis in Statistics, <i lang="fr">Université de Montréal</i>, <time datetime="2019">2019</time>.</p>
+    </article>
+  </div>
+</section>
